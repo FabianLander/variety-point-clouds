@@ -1,0 +1,25 @@
+{
+  "name": "point-clouds",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/run-demo.mjs dev",
+    "build": "node scripts/run-demo.mjs build",
+    "preview": "node scripts/run-demo.mjs preview",
+    "export": "tsx scripts/export.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/three": "^0.181.0",
+    "tsx": "^4.22.3",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4",
+    "vitest": "^4.1.8"
+  },
+  "dependencies": {
+    "three": "^0.181.2"
+  }
+}
