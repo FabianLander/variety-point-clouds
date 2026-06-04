@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, readdirSync } from 'fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync, cpSync } from 'fs';
 import { resolve } from 'path';
 import { execSync } from 'child_process';
 
@@ -33,4 +33,13 @@ console.log(`→ ${demoName}`);
 const extra = command === 'build' ? ` --outDir dist/${demoName} --emptyOutDir` : '';
 execSync(`npx vite ${command}${extra}`, { stdio: 'inherit', cwd: root });
 
-if (command === 'build') console.log(`\n✓ self-contained build → dist/${demoName}/ (copy anywhere)`);
+if (command === 'build') {
+  // Bundle precomputed clouds into the build so it is fully self-contained:
+  // demos fetch them at runtime via the relative 'data/...' path.
+  const dataDir = resolve(root, 'data');
+  if (existsSync(dataDir)) {
+    cpSync(dataDir, resolve(root, 'dist', demoName, 'data'), { recursive: true });
+    console.log(`  + copied data/ → dist/${demoName}/data/`);
+  }
+  console.log(`\n✓ self-contained build → dist/${demoName}/ (copy anywhere)`);
+}

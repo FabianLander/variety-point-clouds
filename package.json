@@ -8,6 +8,7 @@
     "build": "node scripts/run-demo.mjs build",
     "preview": "node scripts/run-demo.mjs preview",
     "export": "tsx scripts/export.ts",
+    "precompute": "tsx scripts/precompute.ts",
     "test": "vitest run",
     "test:watch": "vitest"
   },

@@ -1,0 +1,202 @@
+{"E^s*Cos[c2]*(E^s*Sin[b1]*((Cos[c2]*(E^s*Cos[a1]*(-(E^(-s - \
+t)*Cos[a2]*Sin[a1]) - E^(s - t)*Cos[a1]*Sin[a2]) - (Sin[a1]*(E^(s - \
+t)*Cos[a1]*Cos[a2] - E^(-s - t)*Sin[a1]*Sin[a2]))/E^s))/E^t - \
+E^t*(E^s*Sin[a1]*(-(E^(-s - t)*Cos[a2]*Sin[a1]) - E^(s - \
+t)*Cos[a1]*Sin[a2]) + (Cos[a1]*(E^(s - t)*Cos[a1]*Cos[a2] - E^(-s - \
+t)*Sin[a1]*Sin[a2]))/E^s)*Sin[c2]) + \
+(Cos[b1]*(E^t*Cos[c2]*(E^s*Sin[a1]*(-(E^(-s - t)*Cos[a2]*Sin[a1]) - \
+E^(s - t)*Cos[a1]*Sin[a2]) + (Cos[a1]*(E^(s - t)*Cos[a1]*Cos[a2] - \
+E^(-s - t)*Sin[a1]*Sin[a2]))/E^s) + ((E^s*Cos[a1]*(-(E^(-s - \
+t)*Cos[a2]*Sin[a1]) - E^(s - t)*Cos[a1]*Sin[a2]) - (Sin[a1]*(E^(s - \
+t)*Cos[a1]*Cos[a2] - E^(-s - \
+t)*Sin[a1]*Sin[a2]))/E^s)*Sin[c2])/E^t))/E^s) + \
+(Sin[c2]*(E^s*Cos[b1]*((Cos[c2]*(E^s*Cos[a1]*(-(E^(-s - \
+t)*Cos[a2]*Sin[a1]) - E^(s - t)*Cos[a1]*Sin[a2]) - (Sin[a1]*(E^(s - \
+t)*Cos[a1]*Cos[a2] - E^(-s - t)*Sin[a1]*Sin[a2]))/E^s))/E^t - \
+E^t*(E^s*Sin[a1]*(-(E^(-s - t)*Cos[a2]*Sin[a1]) - E^(s - \
+t)*Cos[a1]*Sin[a2]) + (Cos[a1]*(E^(s - t)*Cos[a1]*Cos[a2] - E^(-s - \
+t)*Sin[a1]*Sin[a2]))/E^s)*Sin[c2]) - \
+(Sin[b1]*(E^t*Cos[c2]*(E^s*Sin[a1]*(-(E^(-s - t)*Cos[a2]*Sin[a1]) - \
+E^(s - t)*Cos[a1]*Sin[a2]) + (Cos[a1]*(E^(s - t)*Cos[a1]*Cos[a2] - \
+E^(-s - t)*Sin[a1]*Sin[a2]))/E^s) + ((E^s*Cos[a1]*(-(E^(-s - \
+t)*Cos[a2]*Sin[a1]) - E^(s - t)*Cos[a1]*Sin[a2]) - (Sin[a1]*(E^(s - \
+t)*Cos[a1]*Cos[a2] - E^(-s - \
+t)*Sin[a1]*Sin[a2]))/E^s)*Sin[c2])/E^t))/E^s))/E^s", \
+"-(E^s*Sin[c2]*(E^s*Sin[b1]*((Cos[c2]*(E^s*Cos[a1]*(-(E^(-s - \
+t)*Cos[a2]*Sin[a1]) - E^(s - t)*Cos[a1]*Sin[a2]) - (Sin[a1]*(E^(s - \
+t)*Cos[a1]*Cos[a2] - E^(-s - t)*Sin[a1]*Sin[a2]))/E^s))/E^t - \
+E^t*(E^s*Sin[a1]*(-(E^(-s - t)*Cos[a2]*Sin[a1]) - E^(s - \
+t)*Cos[a1]*Sin[a2]) + (Cos[a1]*(E^(s - t)*Cos[a1]*Cos[a2] - E^(-s - \
+t)*Sin[a1]*Sin[a2]))/E^s)*Sin[c2]) + \
+(Cos[b1]*(E^t*Cos[c2]*(E^s*Sin[a1]*(-(E^(-s - t)*Cos[a2]*Sin[a1]) - \
+E^(s - t)*Cos[a1]*Sin[a2]) + (Cos[a1]*(E^(s - t)*Cos[a1]*Cos[a2] - \
+E^(-s - t)*Sin[a1]*Sin[a2]))/E^s) + ((E^s*Cos[a1]*(-(E^(-s - \
+t)*Cos[a2]*Sin[a1]) - E^(s - t)*Cos[a1]*Sin[a2]) - (Sin[a1]*(E^(s - \
+t)*Cos[a1]*Cos[a2] - E^(-s - \
+t)*Sin[a1]*Sin[a2]))/E^s)*Sin[c2])/E^t))/E^s)) + \
+(Cos[c2]*(E^s*Cos[b1]*((Cos[c2]*(E^s*Cos[a1]*(-(E^(-s - \
+t)*Cos[a2]*Sin[a1]) - E^(s - t)*Cos[a1]*Sin[a2]) - (Sin[a1]*(E^(s - \
+t)*Cos[a1]*Cos[a2] - E^(-s - t)*Sin[a1]*Sin[a2]))/E^s))/E^t - \
+E^t*(E^s*Sin[a1]*(-(E^(-s - t)*Cos[a2]*Sin[a1]) - E^(s - \
+t)*Cos[a1]*Sin[a2]) + (Cos[a1]*(E^(s - t)*Cos[a1]*Cos[a2] - E^(-s - \
+t)*Sin[a1]*Sin[a2]))/E^s)*Sin[c2]) - \
+(Sin[b1]*(E^t*Cos[c2]*(E^s*Sin[a1]*(-(E^(-s - t)*Cos[a2]*Sin[a1]) - \
+E^(s - t)*Cos[a1]*Sin[a2]) + (Cos[a1]*(E^(s - t)*Cos[a1]*Cos[a2] - \
+E^(-s - t)*Sin[a1]*Sin[a2]))/E^s) + ((E^s*Cos[a1]*(-(E^(-s - \
+t)*Cos[a2]*Sin[a1]) - E^(s - t)*Cos[a1]*Sin[a2]) - (Sin[a1]*(E^(s - \
+t)*Cos[a1]*Cos[a2] - E^(-s - \
+t)*Sin[a1]*Sin[a2]))/E^s)*Sin[c2])/E^t))/E^s))/E^s", \
+"(Sin[c2]*(-((Sin[b1]*(E^t*Cos[c2]*((Cos[a1]*(E^(s + \
+t)*Cos[a2]*Sin[a1] + E^(-s + t)*Cos[a1]*Sin[a2]))/E^s + \
+E^s*Sin[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - E^(s + t)*Sin[a1]*Sin[a2])) \
++ ((-((Sin[a1]*(E^(s + t)*Cos[a2]*Sin[a1] + E^(-s + \
+t)*Cos[a1]*Sin[a2]))/E^s) + E^s*Cos[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - \
+E^(s + t)*Sin[a1]*Sin[a2]))*Sin[c2])/E^t))/E^s) + \
+E^s*Cos[b1]*((Cos[c2]*(-((Sin[a1]*(E^(s + t)*Cos[a2]*Sin[a1] + E^(-s + \
+t)*Cos[a1]*Sin[a2]))/E^s) + E^s*Cos[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - \
+E^(s + t)*Sin[a1]*Sin[a2])))/E^t - E^t*((Cos[a1]*(E^(s + \
+t)*Cos[a2]*Sin[a1] + E^(-s + t)*Cos[a1]*Sin[a2]))/E^s + \
+E^s*Sin[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - E^(s + \
+t)*Sin[a1]*Sin[a2]))*Sin[c2])))/E^s + \
+E^s*Cos[c2]*((Cos[b1]*(E^t*Cos[c2]*((Cos[a1]*(E^(s + \
+t)*Cos[a2]*Sin[a1] + E^(-s + t)*Cos[a1]*Sin[a2]))/E^s + \
+E^s*Sin[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - E^(s + t)*Sin[a1]*Sin[a2])) \
++ ((-((Sin[a1]*(E^(s + t)*Cos[a2]*Sin[a1] + E^(-s + \
+t)*Cos[a1]*Sin[a2]))/E^s) + E^s*Cos[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - \
+E^(s + t)*Sin[a1]*Sin[a2]))*Sin[c2])/E^t))/E^s + \
+E^s*Sin[b1]*((Cos[c2]*(-((Sin[a1]*(E^(s + t)*Cos[a2]*Sin[a1] + E^(-s + \
+t)*Cos[a1]*Sin[a2]))/E^s) + E^s*Cos[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - \
+E^(s + t)*Sin[a1]*Sin[a2])))/E^t - E^t*((Cos[a1]*(E^(s + \
+t)*Cos[a2]*Sin[a1] + E^(-s + t)*Cos[a1]*Sin[a2]))/E^s + \
+E^s*Sin[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - E^(s + \
+t)*Sin[a1]*Sin[a2]))*Sin[c2]))", \
+"(Cos[c2]*(-((Sin[b1]*(E^t*Cos[c2]*((Cos[a1]*(E^(s + \
+t)*Cos[a2]*Sin[a1] + E^(-s + t)*Cos[a1]*Sin[a2]))/E^s + \
+E^s*Sin[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - E^(s + t)*Sin[a1]*Sin[a2])) \
++ ((-((Sin[a1]*(E^(s + t)*Cos[a2]*Sin[a1] + E^(-s + \
+t)*Cos[a1]*Sin[a2]))/E^s) + E^s*Cos[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - \
+E^(s + t)*Sin[a1]*Sin[a2]))*Sin[c2])/E^t))/E^s) + \
+E^s*Cos[b1]*((Cos[c2]*(-((Sin[a1]*(E^(s + t)*Cos[a2]*Sin[a1] + E^(-s + \
+t)*Cos[a1]*Sin[a2]))/E^s) + E^s*Cos[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - \
+E^(s + t)*Sin[a1]*Sin[a2])))/E^t - E^t*((Cos[a1]*(E^(s + \
+t)*Cos[a2]*Sin[a1] + E^(-s + t)*Cos[a1]*Sin[a2]))/E^s + \
+E^s*Sin[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - E^(s + \
+t)*Sin[a1]*Sin[a2]))*Sin[c2])))/E^s - \
+E^s*Sin[c2]*((Cos[b1]*(E^t*Cos[c2]*((Cos[a1]*(E^(s + \
+t)*Cos[a2]*Sin[a1] + E^(-s + t)*Cos[a1]*Sin[a2]))/E^s + \
+E^s*Sin[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - E^(s + t)*Sin[a1]*Sin[a2])) \
++ ((-((Sin[a1]*(E^(s + t)*Cos[a2]*Sin[a1] + E^(-s + \
+t)*Cos[a1]*Sin[a2]))/E^s) + E^s*Cos[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - \
+E^(s + t)*Sin[a1]*Sin[a2]))*Sin[c2])/E^t))/E^s + \
+E^s*Sin[b1]*((Cos[c2]*(-((Sin[a1]*(E^(s + t)*Cos[a2]*Sin[a1] + E^(-s + \
+t)*Cos[a1]*Sin[a2]))/E^s) + E^s*Cos[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - \
+E^(s + t)*Sin[a1]*Sin[a2])))/E^t - E^t*((Cos[a1]*(E^(s + \
+t)*Cos[a2]*Sin[a1] + E^(-s + t)*Cos[a1]*Sin[a2]))/E^s + \
+E^s*Sin[a1]*(E^(-s + t)*Cos[a1]*Cos[a2] - E^(s + \
+t)*Sin[a1]*Sin[a2]))*Sin[c2]))"}
+
+
+
+
+{"E^t*Cos[a2]*(E^s*Sin[c1]*(-(E^t*Sin[b2]*(E^t*Sin[b1]*(-(E^(s - \
+t)*Cos[c1]*Sin[b2]) - E^(-s - t)*Cos[b2]*Sin[c1]) + (Cos[b1]*(E^(s - \
+t)*Cos[b2]*Cos[c1] - E^(-s - t)*Sin[b2]*Sin[c1]))/E^t)) + \
+(Cos[b2]*(E^t*Cos[b1]*(-(E^(s - t)*Cos[c1]*Sin[b2]) - E^(-s - \
+t)*Cos[b2]*Sin[c1]) - (Sin[b1]*(E^(s - t)*Cos[b2]*Cos[c1] - E^(-s - \
+t)*Sin[b2]*Sin[c1]))/E^t))/E^t) + \
+(Cos[c1]*(E^t*Cos[b2]*(E^t*Sin[b1]*(-(E^(s - t)*Cos[c1]*Sin[b2]) - \
+E^(-s - t)*Cos[b2]*Sin[c1]) + (Cos[b1]*(E^(s - t)*Cos[b2]*Cos[c1] - \
+E^(-s - t)*Sin[b2]*Sin[c1]))/E^t) + (Sin[b2]*(E^t*Cos[b1]*(-(E^(s - \
+t)*Cos[c1]*Sin[b2]) - E^(-s - t)*Cos[b2]*Sin[c1]) - (Sin[b1]*(E^(s - \
+t)*Cos[b2]*Cos[c1] - E^(-s - t)*Sin[b2]*Sin[c1]))/E^t))/E^t))/E^s) + \
+(Sin[a2]*(E^s*Cos[c1]*(-(E^t*Sin[b2]*(E^t*Sin[b1]*(-(E^(s - \
+t)*Cos[c1]*Sin[b2]) - E^(-s - t)*Cos[b2]*Sin[c1]) + (Cos[b1]*(E^(s - \
+t)*Cos[b2]*Cos[c1] - E^(-s - t)*Sin[b2]*Sin[c1]))/E^t)) + \
+(Cos[b2]*(E^t*Cos[b1]*(-(E^(s - t)*Cos[c1]*Sin[b2]) - E^(-s - \
+t)*Cos[b2]*Sin[c1]) - (Sin[b1]*(E^(s - t)*Cos[b2]*Cos[c1] - E^(-s - \
+t)*Sin[b2]*Sin[c1]))/E^t))/E^t) - \
+(Sin[c1]*(E^t*Cos[b2]*(E^t*Sin[b1]*(-(E^(s - t)*Cos[c1]*Sin[b2]) - \
+E^(-s - t)*Cos[b2]*Sin[c1]) + (Cos[b1]*(E^(s - t)*Cos[b2]*Cos[c1] - \
+E^(-s - t)*Sin[b2]*Sin[c1]))/E^t) + (Sin[b2]*(E^t*Cos[b1]*(-(E^(s - \
+t)*Cos[c1]*Sin[b2]) - E^(-s - t)*Cos[b2]*Sin[c1]) - (Sin[b1]*(E^(s - \
+t)*Cos[b2]*Cos[c1] - E^(-s - \
+t)*Sin[b2]*Sin[c1]))/E^t))/E^t))/E^s))/E^t", \
+"-(E^t*Sin[a2]*(E^s*Sin[c1]*(-(E^t*Sin[b2]*(E^t*Sin[b1]*(-(E^(s - \
+t)*Cos[c1]*Sin[b2]) - E^(-s - t)*Cos[b2]*Sin[c1]) + (Cos[b1]*(E^(s - \
+t)*Cos[b2]*Cos[c1] - E^(-s - t)*Sin[b2]*Sin[c1]))/E^t)) + \
+(Cos[b2]*(E^t*Cos[b1]*(-(E^(s - t)*Cos[c1]*Sin[b2]) - E^(-s - \
+t)*Cos[b2]*Sin[c1]) - (Sin[b1]*(E^(s - t)*Cos[b2]*Cos[c1] - E^(-s - \
+t)*Sin[b2]*Sin[c1]))/E^t))/E^t) + \
+(Cos[c1]*(E^t*Cos[b2]*(E^t*Sin[b1]*(-(E^(s - t)*Cos[c1]*Sin[b2]) - \
+E^(-s - t)*Cos[b2]*Sin[c1]) + (Cos[b1]*(E^(s - t)*Cos[b2]*Cos[c1] - \
+E^(-s - t)*Sin[b2]*Sin[c1]))/E^t) + (Sin[b2]*(E^t*Cos[b1]*(-(E^(s - \
+t)*Cos[c1]*Sin[b2]) - E^(-s - t)*Cos[b2]*Sin[c1]) - (Sin[b1]*(E^(s - \
+t)*Cos[b2]*Cos[c1] - E^(-s - t)*Sin[b2]*Sin[c1]))/E^t))/E^t))/E^s)) + \
+(Cos[a2]*(E^s*Cos[c1]*(-(E^t*Sin[b2]*(E^t*Sin[b1]*(-(E^(s - \
+t)*Cos[c1]*Sin[b2]) - E^(-s - t)*Cos[b2]*Sin[c1]) + (Cos[b1]*(E^(s - \
+t)*Cos[b2]*Cos[c1] - E^(-s - t)*Sin[b2]*Sin[c1]))/E^t)) + \
+(Cos[b2]*(E^t*Cos[b1]*(-(E^(s - t)*Cos[c1]*Sin[b2]) - E^(-s - \
+t)*Cos[b2]*Sin[c1]) - (Sin[b1]*(E^(s - t)*Cos[b2]*Cos[c1] - E^(-s - \
+t)*Sin[b2]*Sin[c1]))/E^t))/E^t) - \
+(Sin[c1]*(E^t*Cos[b2]*(E^t*Sin[b1]*(-(E^(s - t)*Cos[c1]*Sin[b2]) - \
+E^(-s - t)*Cos[b2]*Sin[c1]) + (Cos[b1]*(E^(s - t)*Cos[b2]*Cos[c1] - \
+E^(-s - t)*Sin[b2]*Sin[c1]))/E^t) + (Sin[b2]*(E^t*Cos[b1]*(-(E^(s - \
+t)*Cos[c1]*Sin[b2]) - E^(-s - t)*Cos[b2]*Sin[c1]) - (Sin[b1]*(E^(s - \
+t)*Cos[b2]*Cos[c1] - E^(-s - \
+t)*Sin[b2]*Sin[c1]))/E^t))/E^t))/E^s))/E^t", \
+"(Sin[a2]*(-((Sin[c1]*((Sin[b2]*(-((Sin[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t) + \
+E^t*Cos[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1])))/E^t + E^t*Cos[b2]*((Cos[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t + \
+E^t*Sin[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1]))))/E^s) + \
+E^s*Cos[c1]*((Cos[b2]*(-((Sin[b1]*(E^(-s + t)*Cos[c1]*Sin[b2] + E^(s + \
+t)*Cos[b2]*Sin[c1]))/E^t) + E^t*Cos[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - \
+E^(s + t)*Sin[b2]*Sin[c1])))/E^t - E^t*Sin[b2]*((Cos[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t + \
+E^t*Sin[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1])))))/E^t + \
+E^t*Cos[a2]*((Cos[c1]*((Sin[b2]*(-((Sin[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t) + \
+E^t*Cos[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1])))/E^t + E^t*Cos[b2]*((Cos[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t + \
+E^t*Sin[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1]))))/E^s + E^s*Sin[c1]*((Cos[b2]*(-((Sin[b1]*(E^(-s \
++ t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t) + \
+E^t*Cos[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1])))/E^t - E^t*Sin[b2]*((Cos[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t + \
+E^t*Sin[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1]))))", \
+"(Cos[a2]*(-((Sin[c1]*((Sin[b2]*(-((Sin[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t) + \
+E^t*Cos[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1])))/E^t + E^t*Cos[b2]*((Cos[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t + \
+E^t*Sin[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1]))))/E^s) + \
+E^s*Cos[c1]*((Cos[b2]*(-((Sin[b1]*(E^(-s + t)*Cos[c1]*Sin[b2] + E^(s + \
+t)*Cos[b2]*Sin[c1]))/E^t) + E^t*Cos[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - \
+E^(s + t)*Sin[b2]*Sin[c1])))/E^t - E^t*Sin[b2]*((Cos[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t + \
+E^t*Sin[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1])))))/E^t - \
+E^t*Sin[a2]*((Cos[c1]*((Sin[b2]*(-((Sin[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t) + \
+E^t*Cos[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1])))/E^t + E^t*Cos[b2]*((Cos[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t + \
+E^t*Sin[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1]))))/E^s + E^s*Sin[c1]*((Cos[b2]*(-((Sin[b1]*(E^(-s \
++ t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t) + \
+E^t*Cos[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + \
+t)*Sin[b2]*Sin[c1])))/E^t - E^t*Sin[b2]*((Cos[b1]*(E^(-s + \
+t)*Cos[c1]*Sin[b2] + E^(s + t)*Cos[b2]*Sin[c1]))/E^t + \
+E^t*Sin[b1]*(E^(-s + t)*Cos[b2]*Cos[c1] - E^(s + t)*Sin[b2]*Sin[c1]))))"}
+
+
+
+"Sin[a2]^2*Sin[b1]^2 - Sin[a1]*Sin[a1 + b1]*Sin[b2]*Sin[a2 + b2]"
+
