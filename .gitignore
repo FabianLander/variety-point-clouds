@@ -24,8 +24,3 @@ npm-debug.log*
 # Env / local overrides
 .env
 .env.local
-
-# GitHub Pages build (scripts/build-all.mjs)
-dist-pages
-demos/*/index.html
-demos/__pages
