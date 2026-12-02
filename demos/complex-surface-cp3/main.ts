@@ -4,8 +4,8 @@ import { createPanel } from '../../src/viewer/overlay';
 import { FERMAT_QUARTIC_SURFACE } from '../../src/examples/surfaces';
 import { sampleHypersurface } from '../../src/solvers/hypersurface';
 import { complexAffineCoords } from '../../src/projections/affine';
-import { compactify } from '../../src/projections/compactify';
-import { sliceVisibility, displayAxesOrthogonalTo } from '../../src/projections/slice';
+import { makeSlicer } from '../../src/projections/slice';
+import { addSliceSliders } from '../../src/viewer/sliceControls';
 import { composeRotation, randomSpeeds, apply } from '../../src/math/unitary';
 import { hueToRgb } from '../../src/math/color';
 
@@ -18,14 +18,16 @@ const samples = sampleHypersurface(def.F, { numPoints: 500000 });
 console.log(`[${def.label}] ${samples.length} points`);
 
 // Slice along axes 1,3,5 (Im parts), display 0,2,4 (Re parts).
-const sliceNormals = [
-  [0, 1, 0, 0, 0, 0],
-  [0, 0, 0, 1, 0, 0],
-  [0, 0, 0, 0, 0, 1],
-];
-const slicePositions = [0, 0, 0];
-let thickness = 0.3;
-const displayAxes = displayAxesOrthogonalTo(sliceNormals, 6);
+const slicer = makeSlicer({
+  dim: 6,
+  normals: [
+    [0, 1, 0, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0],
+    [0, 0, 0, 0, 0, 1],
+  ],
+  thickness: 0.3,
+  scale: SCALE,
+});
 
 const buffer = new PointBuffer({ capacity: samples.length, size: 0.006, opacity: 0.8 });
 scene.add(buffer);
@@ -44,20 +46,12 @@ scene.addAnimateCallback((dt) => {
     const gp = apply(g, p);
     const coords = complexAffineCoords(gp);
     if (!coords) continue;
-    const rel = sliceVisibility(coords, sliceNormals, slicePositions, thickness);
-    if (rel < 0) continue;
-
-    let x = 0, y = 0, z = 0;
-    for (let d = 0; d < 6; d++) {
-      x += coords[d] * displayAxes[0][d];
-      y += coords[d] * displayAxes[1][d];
-      z += coords[d] * displayAxes[2][d];
-    }
-    const [cx, cy, cz] = compactify([x, y, z], SCALE);
+    const s = slicer.project(coords);
+    if (!s) continue;
+    const [cx, cy, cz, alpha] = s;
     buffer.positions[n * 3] = cx;
     buffer.positions[n * 3 + 1] = cy;
     buffer.positions[n * 3 + 2] = cz;
-    const alpha = 1 - rel;
     const r = Math.sqrt(coords[0]*coords[0]+coords[2]*coords[2]+coords[4]*coords[4]);
     hueToRgb((r * 0.3) % 1, buffer.colors, n * 3);
     buffer.colors[n * 3] *= alpha;
@@ -72,18 +66,9 @@ scene.addAnimateCallback((dt) => {
 // --- Overlay ---
 const panel = createPanel();
 panel.addInfo(`${samples.length} pts — ${def.label} (R⁶ → R³)`);
-const sliceLabels = ['Slice Im(z₀)', 'Slice Im(z₁)', 'Slice Im(z₂)'];
-for (let s = 0; s < 3; s++) {
-  panel.addSlider(sliceLabels[s],
-    { min: -2, max: 2, step: 0.01, initial: 0 },
-    (v) => { slicePositions[s] = v; },
-    (v) => { slicePositions[s] = v; },
-  );
-}
-panel.addSlider('Thickness',
-  { min: 0.05, max: 1.0, step: 0.01, initial: 0.3 },
-  (v) => { thickness = v; },
-  (v) => { thickness = v; },
-);
+addSliceSliders(panel, slicer, ['Slice Im(z₀)', 'Slice Im(z₁)', 'Slice Im(z₂)'], {
+  range: { min: -2, max: 2 },
+  thickness: { min: 0.05, max: 1.0 },
+});
 panel.addCheckbox('Rotate U(4)', true, (v) => { rotating = v; });
 scene.start();

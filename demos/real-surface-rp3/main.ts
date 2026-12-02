@@ -1,25 +1,32 @@
 import { Scene } from '../../src/viewer/Scene';
 import { PointBuffer } from '../../src/viewer/PointBuffer';
-import { STEINER_SURFACE } from '../../src/examples/surfaces';
+import { createPanel } from '../../src/viewer/overlay';
+import { REAL_SURFACES } from '../../src/examples/surfaces';
 import { sampleHypersurfaceReal } from '../../src/solvers/hypersurface';
 import { realAffineChart } from '../../src/projections/affine';
 import { compactify } from '../../src/projections/compactify';
 import { composeRotation, randomSpeeds, apply, type RotationSpeed } from '../../src/math/unitary';
 import { phase01, hueToRgb } from '../../src/math/color';
+import type { CPnPoint } from '../../src/math/point';
 
 const scene = new Scene();
 const SCALE = 3.0;
 
-const def = STEINER_SURFACE;
-const samples = sampleHypersurfaceReal(def.F, { numPoints: def.defaultPoints });
-console.log(`[${def.label}] ${samples.length} points`);
-
-const buffer = new PointBuffer({ capacity: samples.length, opacity: 0.6 });
+let samples: CPnPoint[] = [];
+const buffer = new PointBuffer({ capacity: 1, opacity: 0.6 });
 scene.add(buffer);
 
 const speeds: RotationSpeed[] = randomSpeeds(4).filter((s) => !s.complex);
 for (const s of speeds) s.rate *= 0.2;
 let phase = 0;
+
+function loadSurface(idx: number): void {
+  const def = REAL_SURFACES[idx];
+  console.log(`Sampling ${def.label}...`);
+  samples = sampleHypersurfaceReal(def.F, { numPoints: def.defaultPoints });
+  buffer.reset(samples.length);
+  info.textContent = `${def.label} · ${samples.length} pts`;
+}
 
 scene.addAnimateCallback((dt) => {
   phase += dt;
@@ -40,4 +47,15 @@ scene.addAnimateCallback((dt) => {
   buffer.markUpdated();
 });
 
+// --- Overlay ---
+const panel = createPanel();
+const startIdx = REAL_SURFACES.length - 1; // default to the most recently added surface
+panel.addDropdown(
+  REAL_SURFACES.map((s, i) => ({ value: i, label: s.label })),
+  startIdx,
+  (i) => loadSurface(i),
+);
+const info = panel.addInfo('');
+
+loadSurface(startIdx);
 scene.start();

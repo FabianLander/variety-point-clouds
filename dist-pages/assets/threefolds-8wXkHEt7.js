@@ -1,0 +1,1 @@
+import{v as c,a as s,p as a,s as n,m as r}from"./algebra-DBHHwKI_.js";const[o,t,l,e,X]=c(5);s(a(o,5),a(t,5),a(l,5),a(e,5),a(X,5));const d=n(s(a(o,2),a(t,2),a(l,2),a(e,2)),r(2,a(X,2))),m={label:"Real quartic 3-fold in RP⁴",defaultPoints:3e5,F:n(a(d,2),r(3,s(a(o,4),a(t,4),a(l,4),a(e,4))))};export{m as S};

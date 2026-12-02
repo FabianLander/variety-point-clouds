@@ -21,14 +21,17 @@ d new samples.
   the disk boundary).
 - ⚠️ Bias toward components in "large" basins on the projective sphere.
 
-### `sampleCompleteIntersection` — non-square Newton
+### `sampleCompleteIntersection` — damped non-square Newton
 
 For a system `F_1, ..., F_k`. Random starts on the sphere, corrected by
-the minimum-norm Newton step `Δz = J* (J J*)^{-1} F`.
+the damped minimum-norm step `Δz = J* (J J* + λI)^{-1} F` with adaptive
+Levenberg–Marquardt λ and step acceptance (the complex twin of
+`sampleRealSystem` below).
 
-- ✅ Codimension k > 1, smooth, well-conditioned.
-- ❌ Near singular: `J J*` becomes ill-conditioned; current code skips
-  ill-conditioned columns silently, which produces inaccurate steps.
+- ✅ Codimension k > 1, smooth.
+- ✅ Overdetermined / rank-deficient systems (e.g. the twisted cubic in
+  CP³: codim 2 cut by 3 quadrics) — the `+λI` keeps the Gram solve well
+  defined where `J J*` is singular on V.
 - ❌ Small components — random starts rarely hit small basins.
 - ❌ Systems where Bezout number ≫ true component count: many random
   starts converge to the same isolated point.
@@ -44,6 +47,34 @@ Newton-corrected with reprojection to the sphere. Link samples
 - ❌ Non-isolated singularities: dimension of the link is > expected,
   Newton may converge to arbitrary points.
 
+### `sampleRealSystem` — Levenberg–Marquardt Gauss–Newton (real, closure-based)
+
+For an arbitrary smooth real system `F: R^n → R^k` given as a JavaScript
+closure (trig, exp, matrix words — not tied to the `Poly` representation).
+Random starts are drawn from a per-variable box and projected onto
+`V = F⁻¹(0)` by the damped step `Δx = Jᵀ(JJᵀ + λI)⁻¹F`, with adaptive λ
+(Levenberg–Marquardt) and step acceptance. An optional `keep` predicate
+restricts the cloud to an inequality region (e.g. angle bounds), applied
+after correction since Newton may carry a point outside the start box.
+
+The point: the `+λI` regularization keeps the step well-defined where
+`rank(J) < k` — the **overdetermined / rank-deficient** case, more
+equations than the true codimension, with a positive-dimensional solution
+set. (`intersection.ts` now uses the same damped step over C.) Lives in
+`solvers/realsystem.ts`; systems are catalogued in `src/examples/` as the
+`real-system` kind. Jacobians: exact via forward-mode AD when the residual
+is written as a `Scalar<S>` formula (`math/dual.ts`, see fig8), analytic if
+supplied, finite differences otherwise — a residual closure alone is enough.
+
+- ✅ Positive-dimensional real varieties; rank-deficient / overdetermined
+  systems; non-polynomial (transcendental) equations.
+- ✅ Each random start lands on a different point of `V`, so the cloud sweeps
+  the whole component (same idea as the link sampler, generalized).
+- ❌ Small or thin components — random box starts rarely hit small basins,
+  so the accept rate (and wall-clock) suffers as the dimension drops.
+- ⚠️ Sampling density is non-uniform w.r.t. the variety's volume form (fine
+  for visualization; for ML, add volume-form rejection — see below).
+
 ## Methods we'd add
 
 ### Improved Newton (low-hanging fruit, near-term)
@@ -53,15 +84,16 @@ These are tactical improvements to the existing solvers, not new methods:
 - **Armijo line search / damped Newton.** After computing Δz, halve the
   step if the residual didn't decrease, up to ~10 retries. ~15 lines.
   Expands the basin of attraction considerably; should be on by default.
-- **Levenberg–Marquardt damping.** Solve `(JJ* + λI) w = F` instead of
-  `JJ* w = F`, with λ adaptive (decrease near solution, increase when
-  step fails). Handles the ill-conditioned-Gram case gracefully. ~20
-  lines on top of LM. Fixes the silent-failure bug at near-singular points.
+- **Levenberg–Marquardt damping.** ✅ Done in `intersection.ts` (and
+  `realsystem.ts`, which always had it): solve `(JJ* + λI) w = F` with
+  adaptive λ and step acceptance. Still to do for `link.ts`/`fiber`,
+  whose single-equation step has no Gram solve but would benefit from
+  step acceptance.
 - **Stratified starts.** Partition the sphere into cells; draw one start
   per cell. Reduces variance in basin coverage.
 
-These belong inside `intersection.ts` and `link.ts`. The interface
-doesn't change.
+These belong inside the existing solver files. The interface doesn't
+change.
 
 ### Homotopy continuation (medium-term, separate solver)
 

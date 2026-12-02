@@ -50,7 +50,7 @@ export function buildMetadata(
     sampling: {
       requestedPoints: sample.numPoints,
       actualPoints,
-      real: ex.kind !== 'singularity' ? ex.real : undefined,
+      real: ex.kind === 'hypersurface' || ex.kind === 'intersection' ? ex.real : undefined,
       mode: ex.kind === 'singularity' ? (sample.mode ?? 'link') : undefined,
       radius: ex.kind === 'singularity' ? (sample.radius ?? 1.0) : undefined,
       theta: ex.kind === 'singularity' && sample.mode === 'fiber' ? (sample.theta ?? 0) : undefined,

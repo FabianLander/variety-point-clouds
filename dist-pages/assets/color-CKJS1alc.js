@@ -1,0 +1,1 @@
+function c(h,t){const a=h.re*t.re+h.im*t.im,n=h.im*t.re-h.re*t.im,s=Math.atan2(n,a)/(2*Math.PI)+.5;return s-Math.floor(s)}function e(h,t,a){const n=h*2*Math.PI;t[a]=.5+.5*Math.cos(n),t[a+1]=.5+.5*Math.cos(n-2*Math.PI/3),t[a+2]=.5+.5*Math.cos(n-4*Math.PI/3)}export{e as h,c as p};

@@ -1,7 +1,7 @@
 // Shared Newton scaffolding for the solvers in this folder.
 // Not exported outside src/solvers.
 
-import type { CPnPoint } from '../math/point';
+import type { CVec } from '../math/point';
 
 // --- Tolerances and iteration limits ---
 
@@ -13,6 +13,23 @@ export const CONVERGED_RESIDUAL2 = 1e-26;
 export const DEGEN_GRADIENT2 = 1e-30;
 /** Default Newton iterations per sample. */
 export const DEFAULT_NEWTON_ITERS = 25;
+
+// --- Levenberg–Marquardt damping --------------------------------------------
+// Shared by the damped Gauss–Newton solvers (intersection.ts over C,
+// realsystem.ts over R): solve (J J* + λI) w = F, accept the step only if the
+// residual decreased, and adapt λ — down when steps succeed (toward pure
+// Newton), up when they fail (toward gradient descent).
+
+/** Initial damping λ. */
+export const LM_LAMBDA0 = 1e-3;
+/** Multiply λ by this after a rejected step. */
+export const LM_UP = 3;
+/** Multiply λ by this after an accepted step. */
+export const LM_DOWN = 0.4;
+export const LM_MIN = 1e-12;
+export const LM_MAX = 1e8;
+/** Max damping adjustments per outer iteration before giving up. */
+export const LM_TRIES = 12;
 
 // --- Sample loop: random starts + Newton-correct + accept/reject -----------
 
@@ -42,7 +59,7 @@ export function newtonSampleLoop<T>(
  * point, along with the current squared residual. Return null if the step
  * couldn't be computed (e.g., degenerate gradient).
  */
-export type NewtonStepFn = (z: CPnPoint) => { delta: CPnPoint; residual2: number } | null;
+export type NewtonStepFn = (z: CVec) => { delta: CVec; residual2: number } | null;
 
 /**
  * Run a Newton loop with an optional projection back onto a constraint manifold
@@ -50,11 +67,11 @@ export type NewtonStepFn = (z: CPnPoint) => { delta: CPnPoint; residual2: number
  * math; this scaffold just runs the loop, checks convergence, and projects.
  */
 export function projectedNewton(
-  start: CPnPoint,
+  start: CVec,
   step: NewtonStepFn,
-  project: (z: CPnPoint) => CPnPoint,
+  project: (z: CVec) => CVec,
   iters: number = DEFAULT_NEWTON_ITERS,
-): CPnPoint {
+): CVec {
   let z = start.map((c) => ({ ...c }));
   for (let it = 0; it < iters; it++) {
     const s = step(z);
@@ -69,4 +86,4 @@ export function projectedNewton(
 }
 
 /** Identity projection (no constraint manifold). */
-export const noProject = (z: CPnPoint): CPnPoint => z;
+export const noProject = (z: CVec): CVec => z;

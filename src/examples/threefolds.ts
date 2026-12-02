@@ -1,6 +1,8 @@
 // Threefolds in CP⁴ (and RP⁴ real loci).
-import { poly } from '../math/polynomial';
+import { vars, add, sub, mul, pow } from '../math/algebra';
 import type { HypersurfaceExample } from './types';
+
+const [X0, X1, X2, X3, X4] = vars(5);
 
 // --- Fermat quintic 3-fold (Calabi-Yau) --------------------------------
 
@@ -10,13 +12,12 @@ export const FERMAT_QUINTIC_3FOLD: HypersurfaceExample = {
   label: 'Fermat quintic 3-fold  X⁵ + Y⁵ + Z⁵ + W⁵ + V⁵ = 0',
   note: 'Smooth quintic 3-fold in CP⁴, complex dimension 3. Calabi-Yau.',
   defaultPoints: 20000,
-  F: poly(5, [[5,0,0,0,0,1],[0,5,0,0,0,1],[0,0,5,0,0,1],[0,0,0,5,0,1],[0,0,0,0,5,1]]),
+  F: add(pow(X0, 5), pow(X1, 5), pow(X2, 5), pow(X3, 5), pow(X4, 5)),
 };
 
 // --- Real quartic 3-fold in RP⁴ ---------------------------------------
-//
-// F = (X₀² + X₁² + X₂² + X₃² - 2X₄²)² - 3(X₀⁴ + X₁⁴ + X₂⁴ + X₃⁴)
-// expanded out (15 terms, degree 4 in 5 vars).
+
+const Q = sub(add(pow(X0, 2), pow(X1, 2), pow(X2, 2), pow(X3, 2)), mul(2, pow(X4, 2)));
 
 export const SLICE_QUARTIC_3FOLD: HypersurfaceExample = {
   kind: 'hypersurface',
@@ -25,12 +26,7 @@ export const SLICE_QUARTIC_3FOLD: HypersurfaceExample = {
   note: '(X₀² + X₁² + X₂² + X₃² - 2X₄²)² - 3(X₀⁴ + X₁⁴ + X₂⁴ + X₃⁴).',
   defaultPoints: 300000,
   real: true,
-  F: poly(5, [
-    [4,0,0,0,0,-2], [0,4,0,0,0,-2], [0,0,4,0,0,-2], [0,0,0,4,0,-2], [0,0,0,0,4, 4],
-    [2,2,0,0,0, 2], [2,0,2,0,0, 2], [2,0,0,2,0, 2],
-    [0,2,2,0,0, 2], [0,2,0,2,0, 2], [0,0,2,2,0, 2],
-    [2,0,0,0,2,-4], [0,2,0,0,2,-4], [0,0,2,0,2,-4], [0,0,0,2,2,-4],
-  ]),
+  F: sub(pow(Q, 2), mul(3, add(pow(X0, 4), pow(X1, 4), pow(X2, 4), pow(X3, 4)))),
 };
 
 // --- Collections ------------------------------------------------------

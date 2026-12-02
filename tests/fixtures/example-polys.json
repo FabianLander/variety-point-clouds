@@ -1,0 +1,3707 @@
+{
+ "fermat-conic": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "weierstrass-cubic": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      0,
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "fermat-cubic": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "fermat-quartic": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "klein-quartic": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      1,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "fermat-quintic": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      5,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      5,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      5
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "fermat-sextic": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      6,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      6,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      6
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "nodal-cubic": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      0,
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      0,
+      1
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "cuspidal-cubic": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      0,
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "real-elliptic-rp2": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      0,
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "hyperelliptic-x5-x": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      5,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      0,
+      4
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      3
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "hyperelliptic-x6-1": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      6,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      6
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      4
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "hyperelliptic-x5-1": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      5,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      5
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      3
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "hyperelliptic-x7-x": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      7,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      0,
+      6
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      5
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "hyperelliptic-x8-1": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      8,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      8
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      6
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "hyperelliptic-x9-x": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      9,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      0,
+      8
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      7
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "hyperelliptic-x-x2-x4": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      5,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      3,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -5,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 4,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      3
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "fermat-cubic-surface": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "fermat-quartic-surface": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "steiner-surface": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "cubic-xyz-surface": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "fermat-quintic-3fold": [
+  {
+   "numVars": 5,
+   "terms": [
+    {
+     "exponents": [
+      5,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      5,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      5,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      5,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      5
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "slice-quartic-3fold": [
+  {
+   "numVars": 5,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      4,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      4,
+      0
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 4,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -4,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -4,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -4,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      2
+     ],
+     "coeff": {
+      "re": -4,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2-w3": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2-w5": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      5
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2-w7": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      7
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2-w9": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      9
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z3-w4": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z3-w5": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      5
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z3-w7": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      7
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z4-w5": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      5
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z4-w7": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      7
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z5-w6": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      5,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      6
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2-w2": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2-w4": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z3-w3": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z3-w6": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      6
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z4-w4": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2w-w3": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2w-w4": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2w-w5": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      5
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z3-zw2": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      2
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z3-z2w-w4": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z4-zw2-w4": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      2
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z3-w3-z2w": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z4-z2w2-w4": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      2
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z5-zw3": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      5,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-zw-z-plus-w": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      2
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-zw-z2-plus-w2": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z-z2-plus-w2": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      2
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2-w3-sq-plus-w7": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      3
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      6
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      7
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-z2-w3-sq-plus-z5": [
+  {
+   "numVars": 2,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      2,
+      3
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      6
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      5,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "sing-e8-c3": [
+  {
+   "numVars": 3,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      5
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "real-22-rp3": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "real-23-rp3": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": -3,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "real-33-rp3": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "real-44-rp3": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      4
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      1,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      1,
+      3
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "cplx-22-cp3": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -3,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "cplx-23-cp3": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -3,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": -3,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "cplx-33-cp3": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": -3,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": -3,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "cplx-24-cp3": [
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -3,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 4,
+   "terms": [
+    {
+     "exponents": [
+      4,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      4,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      4
+     ],
+     "coeff": {
+      "re": -3,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "cplx-222-cp4": [
+  {
+   "numVars": 5,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 5,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -4,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 5,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -3,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "real-22-rp4-delpezzo": [
+  {
+   "numVars": 5,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 5,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "real-23-rp4-k3": [
+  {
+   "numVars": 5,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 5,
+   "terms": [
+    {
+     "exponents": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      3,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      3,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ],
+     "coeff": {
+      "re": -4,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ],
+ "real-222-rp5-k3": [
+  {
+   "numVars": 6,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 6,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    }
+   ]
+  },
+  {
+   "numVars": 6,
+   "terms": [
+    {
+     "exponents": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 2,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": 1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "coeff": {
+      "re": -1,
+      "im": 0
+     }
+    },
+    {
+     "exponents": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "coeff": {
+      "re": -2,
+      "im": 0
+     }
+    }
+   ]
+  }
+ ]
+}

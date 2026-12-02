@@ -12,7 +12,7 @@
 // the only public way to build a Poly here.
 
 import type { Complex } from './complex';
-import { cAdd, cMul } from './complex';
+import { cAdd, cMul, cScale } from './complex';
 import type { CPnPoint } from './point';
 
 export type Monomial = { exponents: number[]; coeff: Complex };
@@ -61,37 +61,39 @@ export function evaluate(F: Poly, point: CPnPoint): Complex {
 }
 
 /**
- * Holomorphic gradient (∂F/∂z_0, ..., ∂F/∂z_{n-1}) at `point`.
- *
- * TODO: replace with symbolic differentiation (see docs/polynomials.md
- * Layer 4). The current "evaluate the full monomial, then divide by z_k"
- * trick silently drops the derivative term when a coordinate is zero,
- * which is a real bug for Newton iterations that visit coordinate
- * hyperplanes.
+ * Symbolic partial derivative ∂F/∂z_k as a Poly: per monomial, the exponent
+ * e_k drops by one and the coefficient picks up a factor e_k. Exact.
+ */
+export function derivative(F: Poly, k: number): Poly {
+  const terms: Monomial[] = [];
+  for (const m of F.terms) {
+    const e = m.exponents[k];
+    if (e === 0) continue;
+    const exponents = m.exponents.slice();
+    exponents[k] = e - 1;
+    terms.push({ exponents, coeff: cScale(m.coeff, e) });
+  }
+  return { numVars: F.numVars, terms };
+}
+
+// The n derivative polynomials of F, computed once per Poly and cached.
+const gradientCache = new WeakMap<Poly, Poly[]>();
+
+function gradientPolys(F: Poly): Poly[] {
+  let g = gradientCache.get(F);
+  if (!g) {
+    g = Array.from({ length: F.numVars }, (_, k) => derivative(F, k));
+    gradientCache.set(F, g);
+  }
+  return g;
+}
+
+/**
+ * Holomorphic gradient (∂F/∂z_0, ..., ∂F/∂z_{n-1}) at `point`, evaluated
+ * from the cached symbolic derivatives.
  */
 export function gradient(F: Poly, point: CPnPoint): CPnPoint {
-  const n = F.numVars;
-  const grad: CPnPoint = new Array(n);
-  for (let k = 0; k < n; k++) grad[k] = { re: 0, im: 0 };
-
-  for (const m of F.terms) {
-    let allVars: Complex = m.coeff;
-    for (let v = 0; v < n; v++) {
-      for (let a = 0; a < m.exponents[v]; a++) allVars = cMul(allVars, point[v]);
-    }
-    for (let k = 0; k < n; k++) {
-      if (m.exponents[k] === 0) continue;
-      const zk = point[k];
-      const zk2 = zk.re * zk.re + zk.im * zk.im;
-      if (zk2 < 1e-30) continue;
-      const inv = 1 / zk2;
-      const dkRe = (allVars.re * zk.re + allVars.im * zk.im) * inv;
-      const dkIm = (allVars.im * zk.re - allVars.re * zk.im) * inv;
-      const ek = m.exponents[k];
-      grad[k] = { re: grad[k].re + ek * dkRe, im: grad[k].im + ek * dkIm };
-    }
-  }
-  return grad;
+  return gradientPolys(F).map((dF) => evaluate(dF, point));
 }
 
 /**

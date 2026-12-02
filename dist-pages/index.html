@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>variety-point-clouds</title>
+  <style>
+    :root { --bg:#f7f5f0; --ink:#2c2c2c; --teal:#3e938f; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 40px 32px 64px;
+      background: var(--bg); color: var(--ink);
+      font: 14px/1.6 ui-monospace, monospace;
+    }
+    header { max-width: 1100px; margin: 0 auto 28px; }
+    h1 { font-size: 20px; font-weight: 600; margin: 0 0 6px; }
+    .count { opacity: 0.5; font-size: 12px; }
+    #filter {
+      display: block; width: 100%; max-width: 340px; margin-top: 18px;
+      padding: 8px 11px; font: inherit; color: inherit;
+      background: #fff; border: 1px solid rgba(0,0,0,0.15); border-radius: 6px;
+    }
+    #filter:focus { outline: none; border-color: var(--teal); }
+    .grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; gap: 7px;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    }
+    .demo {
+      display: block; padding: 9px 12px;
+      background: #fff; border: 1px solid rgba(0,0,0,0.10); border-radius: 6px;
+      color: inherit; text-decoration: none;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .demo:hover { border-color: var(--teal); color: var(--teal); }
+    .demo[hidden] { display: none; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#1c1c1a; --ink:#e8e6e0; }
+      #filter, .demo { background: #262624; border-color: rgba(255,255,255,0.12); }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>variety-point-clouds</h1>
+    <div class="count">14 demos</div>
+    <input id="filter" type="search" placeholder="filter…" autocomplete="off" />
+  </header>
+  <div class="grid" id="grid">
+      <a class="demo" href="/variety-point-clouds/complete-intersection/">complete-intersection</a>
+      <a class="demo" href="/variety-point-clouds/complex-surface-cp3/">complex-surface-cp3</a>
+      <a class="demo" href="/variety-point-clouds/fig8/">fig8</a>
+      <a class="demo" href="/variety-point-clouds/fig8-projective-hyperbolic/">fig8-projective-hyperbolic</a>
+      <a class="demo" href="/variety-point-clouds/genus2/">genus2</a>
+      <a class="demo" href="/variety-point-clouds/hyperelliptic/">hyperelliptic</a>
+      <a class="demo" href="/variety-point-clouds/markov-surface/">markov-surface</a>
+      <a class="demo" href="/variety-point-clouds/milnor-fiber/">milnor-fiber</a>
+      <a class="demo" href="/variety-point-clouds/poincare-sphere/">poincare-sphere</a>
+      <a class="demo" href="/variety-point-clouds/real-curve-rp2/">real-curve-rp2</a>
+      <a class="demo" href="/variety-point-clouds/real-surface-rp3/">real-surface-rp3</a>
+      <a class="demo" href="/variety-point-clouds/seifert-surface/">seifert-surface</a>
+      <a class="demo" href="/variety-point-clouds/slice-rp4/">slice-rp4</a>
+      <a class="demo" href="/variety-point-clouds/weierstrass-cubic/">weierstrass-cubic</a>
+  </div>
+  <script>
+    const input = document.getElementById('filter');
+    const items = [...document.querySelectorAll('.demo')];
+    input.addEventListener('input', () => {
+      const q = input.value.toLowerCase();
+      for (const el of items) el.hidden = !el.textContent.toLowerCase().includes(q);
+    });
+  </script>
+</body>
+
+</html>

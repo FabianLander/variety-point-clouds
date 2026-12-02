@@ -28,12 +28,7 @@
 
 import { writeFileSync } from 'fs';
 
-import { CURVES } from '../src/examples/curves.ts';
-import { SURFACES } from '../src/examples/surfaces.ts';
-import { THREEFOLDS } from '../src/examples/threefolds.ts';
-import { SINGULARITIES } from '../src/examples/singularities.ts';
-import { INTERSECTIONS } from '../src/examples/intersections.ts';
-import type { Example } from '../src/examples/types.ts';
+import { ALL_EXAMPLES } from '../src/examples/registry.ts';
 
 import {
   sampleVariety,
@@ -47,13 +42,7 @@ import { toCsv } from '../src/export/csv.ts';
 import { toNpy } from '../src/export/npy.ts';
 import { buildMetadata, toMetadataJson } from '../src/export/metadata.ts';
 
-const ALL: Example[] = [
-  ...CURVES,
-  ...SURFACES,
-  ...THREEFOLDS,
-  ...SINGULARITIES,
-  ...INTERSECTIONS,
-];
+const ALL = ALL_EXAMPLES;
 
 const args = process.argv.slice(2);
 function flag(name: string): string | undefined {

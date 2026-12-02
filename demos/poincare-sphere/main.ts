@@ -5,8 +5,8 @@ import { SING_E8_C3 } from '../../src/examples/singularities';
 import { evaluate } from '../../src/math/polynomial';
 import { sampleLink } from '../../src/solvers/link';
 import { cAbs2 } from '../../src/math/complex';
-import { compactify } from '../../src/projections/compactify';
-import { sliceVisibility, displayAxesOrthogonalTo } from '../../src/projections/slice';
+import { makeSlicer } from '../../src/projections/slice';
+import { addSliceSliders } from '../../src/viewer/sliceControls';
 import { hueToRgb } from '../../src/math/color';
 
 const scene = new Scene();
@@ -31,14 +31,16 @@ const R6: number[][] = samples.map((p) => [
 ]);
 
 // Slice along axes 1, 3, 5 (the Im parts), display axes 0, 2, 4 (the Re parts).
-const sliceNormals = [
-  [0, 1, 0, 0, 0, 0],
-  [0, 0, 0, 1, 0, 0],
-  [0, 0, 0, 0, 0, 1],
-];
-const slicePositions = [0, 0, 0];
-let thickness = 0.2;
-const displayAxes = displayAxesOrthogonalTo(sliceNormals, 6);
+const slicer = makeSlicer({
+  dim: 6,
+  normals: [
+    [0, 1, 0, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0],
+    [0, 0, 0, 0, 0, 1],
+  ],
+  thickness: 0.2,
+  scale: SCALE,
+});
 
 const buffer = new PointBuffer({ capacity: samples.length, size: 0.006, opacity: 0.8 });
 scene.add(buffer);
@@ -46,20 +48,12 @@ scene.add(buffer);
 scene.addAnimateCallback(() => {
   let n = 0;
   for (const coords of R6) {
-    const rel = sliceVisibility(coords, sliceNormals, slicePositions, thickness);
-    if (rel < 0) continue;
-
-    let x = 0, y = 0, z = 0;
-    for (let d = 0; d < 6; d++) {
-      x += coords[d] * displayAxes[0][d];
-      y += coords[d] * displayAxes[1][d];
-      z += coords[d] * displayAxes[2][d];
-    }
-    const [cx, cy, cz] = compactify([x, y, z], SCALE);
+    const s = slicer.project(coords);
+    if (!s) continue;
+    const [cx, cy, cz, alpha] = s;
     buffer.positions[n * 3] = cx;
     buffer.positions[n * 3 + 1] = cy;
     buffer.positions[n * 3 + 2] = cz;
-    const alpha = 1 - rel;
     const r = Math.sqrt(coords[0]*coords[0]+coords[2]*coords[2]+coords[4]*coords[4]);
     hueToRgb((r * 0.3) % 1, buffer.colors, n * 3);
     buffer.colors[n * 3] *= alpha;
@@ -75,17 +69,8 @@ scene.addAnimateCallback(() => {
 const panel = createPanel();
 panel.addInfo(`Poincaré homology sphere — ${def.label}`);
 panel.addInfo(`${samples.length} pts on 3-manifold in S⁵, slicing R⁶ → R³`);
-const sliceLabels = ['Slice Im(z₁)', 'Slice Im(z₂)', 'Slice Im(z₃)'];
-for (let s = 0; s < 3; s++) {
-  panel.addSlider(sliceLabels[s],
-    { min: -1, max: 1, step: 0.01, initial: 0 },
-    (v) => { slicePositions[s] = v; },
-    (v) => { slicePositions[s] = v; },
-  );
-}
-panel.addSlider('Thickness',
-  { min: 0.05, max: 0.5, step: 0.01, initial: 0.2 },
-  (v) => { thickness = v; },
-  (v) => { thickness = v; },
-);
+addSliceSliders(panel, slicer, ['Slice Im(z₁)', 'Slice Im(z₂)', 'Slice Im(z₃)'], {
+  range: { min: -1, max: 1 },
+  thickness: { min: 0.05, max: 0.5 },
+});
 scene.start();

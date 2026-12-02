@@ -1,9 +1,17 @@
-// CPnPoint = Complex[] homogeneous coordinates, with normalize, lineAt, sphere ops.
+// Vectors in C^n, with normalize, lineAt, sphere ops.
+//
+// The same array of complex numbers plays two roles in this repo, and the two
+// names keep the mathematics honest:
+//   CVec     — an honest vector in C^n (or R^n with im = 0). Links and Milnor
+//              fibers live on spheres S^{2n-1} ⊂ C^n; real systems live in R^n.
+//   CPnPoint — a CVec used as homogeneous coordinates [z_0 : ... : z_{n-1}]
+//              for a point of CP^{n-1} (defined up to complex scale).
 import type { Complex } from './complex';
 import { cAbs2, cRandn, cAdd, cMul, cScale } from './complex';
 import { randn } from './random';
 
-export type CPnPoint = Complex[];
+export type CVec = Complex[];
+export type CPnPoint = CVec;
 
 export function normalize(p: CPnPoint): CPnPoint {
   let norm2 = 0;

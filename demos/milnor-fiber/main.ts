@@ -8,6 +8,7 @@ import { stereographic } from '../../src/projections/stereographic';
 import { hueToRgb } from '../../src/math/color';
 import { cAbs2 } from '../../src/math/complex';
 import type { CPnPoint } from '../../src/math/point';
+import { attachMeshPanel, slugify } from '../../src/viewer/meshPanel';
 
 const scene = new Scene();
 
@@ -36,9 +37,29 @@ let theta = 0;
 let knotBuffer: PointBuffer | null = null;
 let fiberBuffer: PointBuffer | null = null;
 
+// Mesh source: the fiber surface or the link (knot), optionally with the
+// link's points appended so the fiber's boundary stays well-sampled.
+let meshSource: 'fiber' | 'knot' = 'fiber';
+let includeBoundary = true;
+
 function clearClouds(): void {
   if (knotBuffer) { scene.remove(knotBuffer); knotBuffer.dispose(); knotBuffer = null; }
   if (fiberBuffer) { scene.remove(fiberBuffer); fiberBuffer.dispose(); fiberBuffer = null; }
+  meshHandle?.clearMesh();
+}
+
+function meshPoints(): Float32Array {
+  let snap = (meshSource === 'knot' ? knotBuffer : fiberBuffer)?.visiblePositions()
+    ?? new Float32Array(0);
+  if (meshSource === 'fiber' && includeBoundary && knotBuffer) {
+    const bnd = knotBuffer.visiblePositions();
+    if (bnd.length) {
+      const combined = new Float32Array(snap.length + bnd.length);
+      combined.set(snap); combined.set(bnd, snap.length);
+      snap = combined;
+    }
+  }
+  return snap;
 }
 
 function loadSingularity(idx: number): void {
@@ -58,6 +79,7 @@ function loadSingularity(idx: number): void {
 
 function resampleFiber(): void {
   if (fiberBuffer) { scene.remove(fiberBuffer); fiberBuffer.dispose(); fiberBuffer = null; }
+  meshHandle?.clearMesh();
   const F = PLANE_SINGULARITIES[currentIdx].F;
 
   console.log(`Sampling fiber at θ = ${(theta * 180 / Math.PI).toFixed(0)}°...`);
@@ -85,6 +107,21 @@ panel.addSlider('θ',
     format: (v) => `${(v * 180 / Math.PI).toFixed(0)}°` },
   (v) => { theta = v; resampleFiber(); },
 );
+
+const meshHandle = attachMeshPanel({
+  scene,
+  panel,
+  getPoints: meshPoints,
+  fileName: () => `${slugify(PLANE_SINGULARITIES[currentIdx].label)}-${meshSource}`,
+  defaultKeepBoundaries: 2,
+  extraControls: (p) => {
+    p.addDropdown<'fiber' | 'knot'>([
+      { value: 'fiber', label: 'fiber (surface)' },
+      { value: 'knot', label: 'link (knot)' },
+    ], meshSource, (v) => { meshSource = v; });
+    p.addCheckbox('+ boundary (link) points', includeBoundary, (v) => { includeBoundary = v; });
+  },
+});
 
 loadSingularity(0);
 scene.start();

@@ -18,8 +18,8 @@
 import { writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
 
-import { SYSTEMS, getSystem, systemIds } from '../src/systems/index.ts';
-import type { RealSystemDef } from '../src/systems/types.ts';
+import { REAL_SYSTEMS, getRealSystem } from '../src/examples/registry.ts';
+import type { RealSystemExample } from '../src/examples/types.ts';
 import { sampleRealSystem } from '../src/solvers/realsystem.ts';
 import { encodeCloud, type CloudManifest } from '../src/io/cloud.ts';
 
@@ -31,9 +31,8 @@ function flag(name: string): string | undefined {
 
 if (args.includes('--list')) {
   console.log('Available systems:');
-  for (const id of systemIds()) {
-    const d = SYSTEMS[id];
-    console.log(`  ${id.padEnd(20)} ${d.label}  (${d.numVars} vars, ${d.numEqs} eqns)`);
+  for (const d of REAL_SYSTEMS) {
+    console.log(`  ${d.id.padEnd(20)} ${d.label}  (${d.numVars} vars, ${d.numEqs} eqns)`);
   }
   process.exit(0);
 }
@@ -52,11 +51,11 @@ for (let i = 0; i < args.length; i++) {
   break;
 }
 
-let targets: RealSystemDef[];
+let targets: RealSystemExample[];
 if (args.includes('--all')) {
-  targets = systemIds().map((id) => SYSTEMS[id]);
+  targets = REAL_SYSTEMS;
 } else if (positional) {
-  const def = getSystem(positional);
+  const def = getRealSystem(positional);
   if (!def) {
     console.error(`No system with id "${positional}". Use --list to see ids.`);
     process.exit(1);
@@ -74,16 +73,15 @@ for (const def of targets) {
   const numPoints = points ?? def.defaultPoints;
   console.error(`\n[${def.id}] sampling ${numPoints} points (tol ${tol})...`);
   const t0 = Date.now();
-  const pts = sampleRealSystem(
-    { numVars: def.numVars, numEqs: def.numEqs, residual: def.residual },
-    { numPoints, box: def.box, keep: def.keep, tol, maxAttempts: numPoints * 40 },
-  );
+  const pts = sampleRealSystem(def, {
+    numPoints, box: def.box, keep: def.keep, tol, maxAttempts: numPoints * 40,
+  });
   const ms = Date.now() - t0;
 
   let residualMax = 0;
   for (const x of pts) {
     let r2 = 0;
-    for (const f of def.residual(x)) r2 += f * f;
+    for (const f of def.evaluate(x)) r2 += f * f;
     if (r2 > residualMax) residualMax = r2;
   }
 

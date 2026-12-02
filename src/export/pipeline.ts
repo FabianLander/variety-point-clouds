@@ -45,12 +45,22 @@ export function sampleVariety(ex: Example, opts: SampleOptions = {}): CPnPoint[]
       }
       return sampleLink(ex.F, { numPoints, radius });
     }
+    case 'real-system':
+      // Real systems live in affine R^n — normalizing them onto a projective
+      // chart (which this pipeline's embeddings assume) would be meaningless.
+      throw new Error(
+        `"${ex.id}" is a real affine system; sample it with sampleRealSystem / the precompute CLI`,
+      );
   }
 }
 
-/** Number of homogeneous (or local) variables in F: the "input" complex dimension n. */
+/** Number of homogeneous (or local) variables in F: the "input" dimension n. */
 export function sourceVars(ex: Example): number {
-  return ex.kind === 'intersection' ? ex.system[0].numVars : ex.F.numVars;
+  switch (ex.kind) {
+    case 'intersection': return ex.system[0].numVars;
+    case 'real-system': return ex.numVars;
+    default: return ex.F.numVars;
+  }
 }
 
 // --- Embedding --------------------------------------------------------------

@@ -8,6 +8,7 @@ import { sampleFiber } from '../../src/solvers/link';
 import { stereographic } from '../../src/projections/stereographic';
 import { cAbs2 } from '../../src/math/complex';
 import type { CPnPoint } from '../../src/math/point';
+import { attachMeshPanel, slugify } from '../../src/viewer/meshPanel';
 
 const scene = new Scene();
 
@@ -58,6 +59,7 @@ let buffer: PointBuffer | null = null;
 
 function resample(): void {
   if (buffer) { scene.remove(buffer); buffer.dispose(); }
+  meshHandle?.clearMesh();
   const F = PLANE_SINGULARITIES[currentIdx].F;
   const pts = sampleFullFiber(F, theta, numPoints);
 
@@ -107,6 +109,14 @@ panel.addSlider('Points',
     format: (v) => `${(v / 1000).toFixed(0)}k` },
   (v) => { numPoints = v; resample(); },
 );
+
+// Meshing: operate on the current surface point cloud.
+const meshHandle = attachMeshPanel({
+  scene,
+  panel,
+  getPoints: () => buffer?.visiblePositions() ?? new Float32Array(0),
+  fileName: () => `seifert-${slugify(PLANE_SINGULARITIES[currentIdx].label)}`,
+});
 
 resample();
 scene.start();

@@ -71,6 +71,11 @@ export class PointBuffer extends THREE.Points {
     this.geometry.setDrawRange(0, n);
   }
 
+  /** Snapshot of the currently visible positions (3 floats per point). */
+  visiblePositions(): Float32Array {
+    return this.positions.slice(0, this.geometry.drawRange.count * 3);
+  }
+
   markUpdated(): void {
     (this.geometry.attributes.position as THREE.BufferAttribute).needsUpdate = true;
     (this.geometry.attributes.color as THREE.BufferAttribute).needsUpdate = true;

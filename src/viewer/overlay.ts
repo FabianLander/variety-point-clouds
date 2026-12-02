@@ -158,6 +158,42 @@ export class Panel {
     this.body.appendChild(btn);
     return btn;
   }
+
+  /**
+   * A nested collapsible section. Returns a Panel-like whose `add*` methods
+   * append into the group's body, so controls can be organized into folders.
+   */
+  addGroup(title: string, opts: { collapsed?: boolean } = {}): Panel {
+    const wrap = document.createElement('div');
+    wrap.style.cssText = 'margin:8px 0 4px;border-left:2px solid #333;padding-left:8px';
+
+    const header = document.createElement('div');
+    header.style.cssText = 'display:flex;align-items:center;justify-content:space-between;cursor:pointer;margin-bottom:2px';
+    const titleEl = document.createElement('span');
+    titleEl.style.cssText = 'font-size:11px;text-transform:uppercase;letter-spacing:0.06em;color:#9aa0aa';
+    titleEl.textContent = title;
+    const toggle = document.createElement('span');
+    toggle.style.cssText = 'font-size:11px;color:#8c8c95';
+
+    const body = document.createElement('div');
+    const collapsed = opts.collapsed ?? false;
+    body.style.display = collapsed ? 'none' : 'block';
+    toggle.textContent = collapsed ? '▶' : '▼';
+
+    header.append(titleEl, toggle);
+    header.addEventListener('click', () => {
+      const open = body.style.display !== 'none';
+      body.style.display = open ? 'none' : 'block';
+      toggle.textContent = open ? '▶' : '▼';
+    });
+    wrap.append(header, body);
+    this.body.appendChild(wrap);
+
+    const child: Panel = Object.create(Panel.prototype);
+    child.root = wrap;
+    child.body = body;
+    return child;
+  }
 }
 
 export function createPanel(opts?: { title?: string; collapsed?: boolean }): Panel {

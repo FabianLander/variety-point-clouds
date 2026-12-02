@@ -1,0 +1,1 @@
+const h=[[0,1,.31],[2,3,.22],[4,5,.17],[6,7,.13],[1,4,.11],[0,5,.07],[2,7,.05],[3,6,.09]];function l(i,r,s){const t=i.slice();for(const[n,o,b]of h){if(n>=s||o>=s)continue;const c=r*b,a=Math.cos(c),e=Math.sin(c),u=t[n],f=t[o];t[n]=a*u-e*f,t[o]=e*u+a*f}return t}export{l as t};

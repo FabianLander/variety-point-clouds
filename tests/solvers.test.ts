@@ -51,6 +51,23 @@ describe('sampleCompleteIntersection', () => {
   });
 });
 
+describe('sampleCompleteIntersection: overdetermined / rank-deficient', () => {
+  it('samples the twisted cubic in CP^3 (codim 2 cut by 3 quadrics)', () => {
+    // V(XZ - Y², YW - Z², XW - YZ): three equations, codimension two, so
+    // JJ* is singular everywhere on V. Needs the Levenberg-Marquardt damping.
+    const F1 = poly(4, [[1,0,1,0,1],[0,2,0,0,-1]]);
+    const F2 = poly(4, [[0,1,0,1,1],[0,0,2,0,-1]]);
+    const F3 = poly(4, [[1,0,0,1,1],[0,1,1,0,-1]]);
+    const samples = sampleCompleteIntersection([F1, F2, F3], { numPoints: 50 });
+    expect(samples.length).toBeGreaterThan(10);
+    for (const p of samples) {
+      for (const F of [F1, F2, F3]) {
+        expect(cAbs2(evaluate(F, p))).toBeLessThan(1e-10);
+      }
+    }
+  });
+});
+
 describe('sampleLink', () => {
   it('samples on V(z^2 + w^2) intersect S^3: on sphere and on V(F)', () => {
     const F = poly(2, [[2, 0, 1], [0, 2, 1]]);
